@@ -17,7 +17,7 @@
     "lucide-react": "^0.400.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-router": "8.3.0",
+    "react-router": "8.5.1",
     "recharts": "^2.13.0"
   },
   "devDependencies": {
